@@ -8,18 +8,18 @@ I build and run Kubernetes platforms at Orange, on bare metal, OpenStack and pub
 </picture>
 
 **Orange**, since Feb 2025<br>
-I provision high-availability clusters with Terraform and Ansible, and ship about 60 services to them with Helm, GitLab CI and Argo CD. I have also carried out eleven migrations from on-premise to GCP, and built an internal LLM server on vLLM.
+I provision high-availability clusters with Terraform and Ansible, and ship about 60 services to them with Helm, GitLab CI and Argo CD. I have also carried out eleven migrations from on-premise to GCP, and built an internal LLM server on vLLM. For several subsidiaries, I work with the CTO on architecture, sizing and cost.
 
 **Bankin'**, Sept 2023 to Oct 2024<br>
-ECS and EKS in production on AWS. I reworked alerting and dashboards, tightened security, and took €2,000 a month off the database bill.
+I ran ECS and EKS in production on AWS with Terraform, reworked alerting and dashboards, added security checks to the shared Jenkins library, and took €2,000 a month off the database bill.
 
 **Via Mobilis**, Sept 2021 to Sept 2023<br>
-Gradual move from OVH to GCP, mostly PostgreSQL databases. GKE with Jenkins and GitLab CI, and the data lake behind the BigQuery warehouse.
+I planned and ran a gradual move from OVH to GCP, mostly PostgreSQL databases. I also set up GKE with Jenkins and GitLab CI, server access through Teleport, and the data lake behind the BigQuery warehouse.
 
 **CESI**, since 2025<br>
-Guest lecturer, about 15 hours a year: CI/CD, Terraform, Kubernetes and cloud security. I studied systems and networks there.
+About 15 hours of lectures a year on CI/CD, Terraform, Kubernetes, Linux hardening and cloud security, at the school where I studied systems and networks.
 
 **On my own time**<br>
-A self-hosted n8n platform, deployed with Docker, Terraform and Ansible.
+A self-hosted n8n platform for automations, deployed with Docker, Terraform and Ansible.
 
 [LinkedIn](https://www.linkedin.com/in/sebastien-vujic/) · [Email](mailto:sebastienvujic@gmail.com)
