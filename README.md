@@ -1,43 +1,25 @@
-<div align="center">
-   <h1>Hi there, I'm Sebastien <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> </h1>
-   
-   
-</div>
+### Sébastien Vujic, Cloud / DevOps engineer
 
-<div align="center">
-    
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/sebastien-vujic/) &nbsp;
-[![Gmail](https://skillicons.dev/icons?i=gmail)](mailto:sebastienvujic@gmail.com?subject=Hello%20Jasper,%20From%20Github)
+I build and run Kubernetes platforms at Orange, on bare metal, OpenStack and public cloud. Based between Paris and Nancy, France.
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/rack-dark.svg">
+  <img align="right" width="320" src="assets/rack-light.svg" alt="My stack, drawn as a server rack. Delivery: GitLab CI, Argo CD, Jenkins, GitHub Actions. Kubernetes: kubeadm, OpenShift, GKE, EKS, Helm, Istio, Calico, Longhorn. LLM serving: vLLM, FAISS, four H200 GPUs. Monitoring: Prometheus, Grafana, Sentry, SigNoz, Datadog. Data: PostgreSQL, ClickHouse, Spark, BigQuery. Security: Falco, Kyverno, Checkov, Snyk. Code: Terraform, Ansible, Python, Bash. Hosting: GCP, AWS, OCI, OpenStack, bare metal.">
+</picture>
 
-- 🔭 I’m currently working at [Bankin ](https://www.linkedin.com/company/bankin/)
-- 🌱 I’m passionate about [Cloud](https://aws.amazon.com/serverless/) and [DevOps](https://ethereum.org/en/web3/).
-- 📝 I’m aiming to write **one article per month** starting from November 2024.
-- 🏆 I'm striving to increase my [GitHub stats rating](#🏆-my-stats) by contributing to [open source](https://opensource.com/resources/what-open-source).
+**Orange**, since Feb 2025<br>
+I provision high-availability clusters with Terraform and Ansible, and ship about 60 services to them with Helm, GitLab CI and Argo CD. I have also carried out eleven migrations from on-premise to GCP, and built an internal LLM server on vLLM.
 
+**Bankin'**, Sept 2023 to Oct 2024<br>
+ECS and EKS in production on AWS. I reworked alerting and dashboards, tightened security, and took €2,000 a month off the database bill.
 
-<div align="center">
+**Via Mobilis**, Sept 2021 to Sept 2023<br>
+Gradual move from OVH to GCP, mostly PostgreSQL databases. GKE with Jenkins and GitLab CI, and the data lake behind the BigQuery warehouse.
 
-## 💻 My Tech Stack:
+**CESI**, since 2025<br>
+Guest lecturer, about 15 hours a year: CI/CD, Terraform, Kubernetes and cloud security. I studied systems and networks there.
 
-[![AWS, GCP, Terraform, Jenkins, Javascript, Java, Python, Bash, Kubernetes, Docker, Vim](https://skillicons.dev/icons?i=aws,gcp,terraform,javascript,java,python,bash,kubernetes,docker,vim)](https://skillicons.dev)
+**On my own time**<br>
+A self-hosted n8n platform, deployed with Docker, Terraform and Ansible.
 
-
-## 🏆 My Stats:
-
-<p>
-    <img height=175 alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=sekolak&show_icons=true&count_private=true&theme=dark" />&nbsp;&nbsp;
-    <img height=175 alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sekolak&layout=compact&theme=dark" />&nbsp;&nbsp;
-</p>
-
-
-## 🎮 When I'm AFK:
-
-![PlayStation 5](https://img.shields.io/badge/Playstation%205-003791?style=for-the-badge&logo=playstation-5&logoColor=white) &nbsp;
-![Netflix](https://img.shields.io/badge/Netflix-E50914?style=for-the-badge&logo=netflix&logoColor=white) &nbsp;
-![Crunchyroll](https://img.shields.io/badge/Crunchyroll-F47521?style=for-the-badge&logo=crunchyroll&logoColor=white)
-![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white)
-
-
-</div>
+[LinkedIn](https://www.linkedin.com/in/sebastien-vujic/) · [Email](mailto:sebastienvujic@gmail.com)
